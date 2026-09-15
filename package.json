@@ -2,6 +2,6 @@
   "name": "waline-server",
   "version": "1.0.0",
   "dependencies": {
-    "@waline/vercel": "latest"
+    "@waline/vercel": "1.39.3"
   }
 }
